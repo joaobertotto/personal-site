@@ -366,6 +366,11 @@ const en: Dictionary = {
       title: "Parametric Engine",
       description:
         "CAD in the browser for print-ready parts you can resize. Each model is a short JavaScript file — replicad on OpenCascade WASM, drawn with three.js — and its parameters show up as sliders, toggles and font pickers. Set your sizes, measure the result, then download a 3MF laid out on the bed, an STL, or SVG/DXF for the laser cutter. Card frames that print in place, display risers that clip together, a record shelf with your own text: designs that started in Fusion 360, now resized in seconds instead of remodeled.",
+      cover: {
+        src: "/work/parametric-engine/omni-frame.png",
+        alt: "The Omni Frame: a print-in-place frame for cards, slabs and comics, shown in the Parametric Engine viewport",
+        caption: "Omni Frame",
+      },
       images: [
         {
           src: "/work/parametric-engine/design.png",
@@ -501,9 +506,15 @@ const en: Dictionary = {
         span: "col-span-1 row-span-2",
       },
       {
+        id: "tile-parametric-engine",
+        kind: "project",
+        projectId: "parametric-engine",
+        span: "col-span-1",
+      },
+      {
         id: "tile-cad-pipeline", // projectId: "cad-pipeline"
         kind: "inProgress",
-        span: "col-span-1 row-span-2",
+        span: "col-span-1",
       },
     ],
     // Anchor + cluster: map is a 2x2 anchor, the four widgets form a 2x2

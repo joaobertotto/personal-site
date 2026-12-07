@@ -68,6 +68,8 @@ export type Project = {
   href?: string
   /** Internal case-study page. Tiles and portfolio titles link here when set. */
   pagePath?: string
+  /** Home tile cover. Falls back to images[0]. */
+  cover?: ProjectImage
   images: ProjectImage[]
 }
 

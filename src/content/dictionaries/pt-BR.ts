@@ -366,6 +366,11 @@ const ptBR: Dictionary = {
       title: "Parametric Engine",
       description:
         "CAD no navegador para peças prontas para imprimir, no tamanho que você precisar. Cada modelo é um arquivo JavaScript curto — replicad sobre OpenCascade WASM, renderizado com three.js — e seus parâmetros viram sliders, botões e seletores de fonte. Ajuste as medidas, meça o resultado e baixe um 3MF já distribuído na mesa, um STL, ou SVG/DXF para a cortadora a laser. Molduras de card que imprimem montadas, expositores que se encaixam lado a lado, uma prateleira de discos com o seu texto: projetos que nasceram no Fusion 360 e agora mudam de tamanho em segundos, sem remodelar.",
+      cover: {
+        src: "/work/parametric-engine/omni-frame.png",
+        alt: "The Omni Frame: moldura impressa em uma peça para cards, slabs e quadrinhos, no viewport do Parametric Engine",
+        caption: "Omni Frame",
+      },
       images: [
         {
           src: "/work/parametric-engine/design.png",
@@ -501,9 +506,15 @@ const ptBR: Dictionary = {
         span: "col-span-1 row-span-2",
       },
       {
+        id: "tile-parametric-engine",
+        kind: "project",
+        projectId: "parametric-engine",
+        span: "col-span-1",
+      },
+      {
         id: "tile-cad-pipeline", // projectId: "cad-pipeline"
         kind: "inProgress",
-        span: "col-span-1 row-span-2",
+        span: "col-span-1",
       },
     ],
     // Anchor + cluster: map is a 2x2 anchor, the four widgets form a 2x2

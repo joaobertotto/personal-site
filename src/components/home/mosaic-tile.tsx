@@ -21,7 +21,7 @@ export function MosaicTile({
   span,
   className,
 }: MosaicTileProps) {
-  const cover = project.images[0]
+  const cover = project.cover ?? project.images[0]
 
   // Screenshots land in `public/work/` over time, so a tile may point at a
   // file that is not there yet. Dropping the image on error falls back to the
