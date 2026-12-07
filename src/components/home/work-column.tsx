@@ -61,7 +61,8 @@ export function WorkColumn({ dictionary }: WorkColumnProps) {
         headingId="work-band"
         label={ui.work}
         tiles={mosaic.work}
-        projects={work}
+        // Work tiles may point at maker projects (e.g. Saber Builder).
+        projects={[...work, ...maker]}
         ui={ui}
       />
       <MosaicBand

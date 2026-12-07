@@ -1,6 +1,7 @@
 "use client"
 
 import Image from "next/image"
+import Link from "next/link"
 import { useState } from "react"
 
 import { LocaleText } from "@/components/i18n/locale-text"
@@ -9,6 +10,7 @@ import type { Project, ProjectImage } from "@/content/types"
 type ProjectSectionProps = {
   project: Project
   visitLabel: string
+  storyLabel: string
 }
 
 /**
@@ -38,7 +40,11 @@ function ProjectFrame({ image }: { image: ProjectImage }) {
   )
 }
 
-export function ProjectSection({ project, visitLabel }: ProjectSectionProps) {
+export function ProjectSection({
+  project,
+  visitLabel,
+  storyLabel,
+}: ProjectSectionProps) {
   return (
     <article
       id={project.id}
@@ -50,6 +56,16 @@ export function ProjectSection({ project, visitLabel }: ProjectSectionProps) {
           <h2 id={`${project.id}-title`} className="text-display text-2xl">
             <LocaleText>{project.title}</LocaleText>
           </h2>
+          {project.pagePath ? (
+            <Link
+              href={project.pagePath}
+              data-umami-event="project:story"
+              data-umami-event-project={project.id}
+              className="text-sm text-muted-foreground underline-offset-4 hover:underline"
+            >
+              <LocaleText>{storyLabel}</LocaleText>
+            </Link>
+          ) : null}
           {project.href ? (
             <a
               href={project.href}

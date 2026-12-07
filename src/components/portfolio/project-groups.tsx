@@ -12,16 +12,19 @@ export function ProjectGroups() {
         label={ui.work}
         projects={work}
         visitLabel={ui.visitProject}
+        storyLabel={ui.readStory}
       />
       <ProjectGroup
         label={ui.maker}
         projects={maker}
         visitLabel={ui.visitProject}
+        storyLabel={ui.readStory}
       />
       <ProjectGroup
         label={ui.fun}
         projects={fun}
         visitLabel={ui.visitProject}
+        storyLabel={ui.readStory}
       />
     </>
   )

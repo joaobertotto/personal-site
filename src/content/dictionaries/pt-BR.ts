@@ -12,6 +12,11 @@ const ptBR: Dictionary = {
       description:
         "Trabalhos selecionados — storefronts, ferramentas de produto e experimentos com React, TypeScript e Next.js.",
     },
+    saberBuilder: {
+      title: "Saber Builder · João Bertotto",
+      description:
+        "Um configurador 3D de sabres de luz que criei, levei para dentro da Legion Sabers como produto de verdade e reconstruí. A história, a stack e o que aprendi.",
+    },
     contact: {
       title: "Contato · João Bertotto",
       description:
@@ -30,6 +35,7 @@ const ptBR: Dictionary = {
     cv: "Baixar CV",
     project: "Projeto",
     visitProject: "Visitar projeto",
+    readStory: "Ler a história",
     inProgress: {
       label: "Em andamento",
     },
@@ -125,6 +131,66 @@ const ptBR: Dictionary = {
       send: "Abrir no app de e-mail",
       hint: "Isto abre seu app de e-mail com a mensagem pronta para enviar — nada é enviado para este site.",
     },
+  },
+  saberBuilder: {
+    eyebrow: "Estudo de caso · 3D",
+    title: "Saber Builder",
+    tagline: "Um configurador 3D de sabres de luz, de projeto pessoal a produto real, e de volta.",
+    openLive: "Abrir o builder ao vivo",
+    seeOriginal: "Ver o original",
+    stackLabel: "Stack",
+    liveUrl: "https://saberbuilder.joaobertotto.com",
+    legacyUrl: "https://oldbuilder.joaobertotto.com",
+    stack: [
+      "Three.js",
+      "TypeScript",
+      "Blender (peças com bones)",
+      "Máquina de estados",
+    ],
+    sections: [
+      {
+        id: "origin",
+        heading: "Origem",
+        body: "Eu criei o primeiro Saber Builder por conta própria, um configurador 3D de sabres de luz, e coloquei no ar. Ele me rendeu trabalhos como freelancer, inclusive para a Legion Sabers, que acabou me contratando em tempo integral.",
+      },
+      {
+        id: "problem",
+        heading: "Problema",
+        body: "Dentro da Legion, decidimos transformá-lo em produto de verdade, então toda configuração precisava ser fabricável. O cliente escolhe cada peça do cabo, o material e a eletrônica interna, de uma placa básica até a premium.",
+      },
+      {
+        id: "build",
+        heading: "Construção",
+        body: "Redesenvolvi tudo do zero. Projetei peças reais e conversei com nosso fabricante sobre o que ele realmente conseguia produzir. Cada peça é modelada no Blender e rigada com um único bone, então trocar ou mover uma peça no app é só acionar o bone dela. O lado Three.js funciona como um pequeno motor de jogo, guiado por uma máquina de estados.",
+      },
+      {
+        id: "aftermath",
+        heading: "Desfecho",
+        body: "O projeto foi encerrado. Com o preço final, os sabres customizados ficavam tão caros que quase ninguém comprava. Somando hospedagem e desenvolvimento contínuo, não valia a pena para a empresa naquele momento, e as ferramentas de IA ainda não eram boas o bastante para baratear muito a construção. A versão da Legion está preservada em oldbuilder.joaobertotto.com.",
+      },
+      {
+        id: "lesson",
+        heading: "Lição",
+        body: "Um produto 3D só é tão bom quanto o objeto real por trás dele. Custo e fabricabilidade devem estar no modelo de dados desde o primeiro dia, e não depois que o visualizador já está bonito.",
+      },
+      {
+        id: "today",
+        heading: "Hoje",
+        body: "saberbuilder.joaobertotto.com é a nova versão no ar: reconstruído e no ar de novo.",
+      },
+    ],
+    images: [
+      {
+        src: "/work/saber-builder/engine.png",
+        alt: "Engine do Saber Builder: peças do punho na bancada, com as abas Componentes, Eletrônica e Lâmina",
+        caption: "Engine",
+      },
+      {
+        src: "/work/saber-builder/new-stages.png",
+        alt: "Saber Builder explicando as três etapas: componentes, eletrônica e lâmina",
+        caption: "Três etapas",
+      },
+    ],
   },
   experience: [
     {
@@ -326,28 +392,23 @@ const ptBR: Dictionary = {
       ],
     },
     {
-      id: "configurator",
-      title: "Configurador de produto",
+      id: "saber-builder",
+      title: "Saber Builder",
       description:
-        "Um configurador em Three.js que permite montar um sabre customizado no navegador — preview 3D ao vivo, restrições de opções e caminho direto para o carrinho.",
+        "Um configurador 3D de sabres de luz: criado por conta própria, redesenvolvido dentro da Legion Sabers como produto fabricável e agora reconstruído e no ar de novo. Peças, materiais e eletrônica, renderizados em Three.js.",
+      href: "https://saberbuilder.joaobertotto.com",
+      pagePath: "/portfolio/saber-builder",
       images: [
         {
-          alt: "Vista desktop do configurador 3D de sabres",
-          caption: "Builder desktop",
-          span: "md:col-span-2 md:row-span-2",
-        },
-        {
-          alt: "Painel de seleção de peças no configurador",
-          caption: "Painel de peças",
-        },
-        {
-          alt: "Experiência mobile do configurador",
-          caption: "Mobile",
-        },
-        {
-          alt: "Sabre configurado pronto para adicionar ao carrinho",
-          caption: "Pronto para o carrinho",
+          src: "/work/saber-builder/engine.png",
+          alt: "Engine do Saber Builder: peças do punho na bancada, com as abas Componentes, Eletrônica e Lâmina",
+          caption: "Engine",
           span: "md:col-span-2",
+        },
+        {
+          src: "/work/saber-builder/new-stages.png",
+          alt: "Saber Builder explicando as três etapas: componentes, eletrônica e lâmina",
+          caption: "Três etapas",
         },
       ],
     },
@@ -397,14 +458,20 @@ const ptBR: Dictionary = {
     // `kind: "project"` and the `projectId` noted below. Screenshots are not
     // ready yet; placeholders keep the grid from collapsing on launch.
     //
-    // Legion Sabers (2x2) anchors the band; Wotan and Fulfillment stack
-    // beside it as full-width strips. Fills a 4x2 grid exactly on md+, 2x4
-    // on mobile. Stand It Up stays off the home page on purpose.
+    // Legion Sabers and Saber Builder (both 2x2) anchor the band; Wotan and
+    // Fulfillment follow as full-width strips. Fills a 4x3 grid exactly on
+    // md+, 2x4 on mobile. Stand It Up stays off the home page on purpose.
     work: [
       {
         id: "tile-legion-sabers",
         kind: "project",
         projectId: "legion-sabers",
+        span: "col-span-2 row-span-2",
+      },
+      {
+        id: "tile-saber-builder",
+        kind: "project",
+        projectId: "saber-builder",
         span: "col-span-2 row-span-2",
       },
       {
@@ -419,8 +486,7 @@ const ptBR: Dictionary = {
       },
     ],
     // Brickfig (2x2) + two portraits: the droid stays live; CAD is a
-    // placeholder until its shots land. The configurator is portfolio-only
-    // until it has screenshots. Fills a 4x2 grid exactly on md+,
+    // placeholder until its shots land. Fills a 4x2 grid exactly on md+,
     // and stacks into a 2x4 grid on mobile.
     maker: [
       {

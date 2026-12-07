@@ -66,7 +66,30 @@ export type Project = {
   title: string
   description: string
   href?: string
+  /** Internal case-study page. Tiles and portfolio titles link here when set. */
+  pagePath?: string
   images: ProjectImage[]
+}
+
+export type StorySection = {
+  id: string
+  heading: string
+  body: string
+}
+
+export type SaberBuilderPage = {
+  eyebrow: string
+  title: string
+  tagline: string
+  openLive: string
+  seeOriginal: string
+  stackLabel: string
+  stack: string[]
+  /** Story sections, rendered in order. */
+  sections: StorySection[]
+  images: ProjectImage[]
+  liveUrl: string
+  legacyUrl: string
 }
 
 export type PageMeta = {
@@ -102,6 +125,7 @@ export type Dictionary = {
     home: PageMeta
     portfolio: PageMeta
     contact: PageMeta
+    saberBuilder: PageMeta
   }
   ui: {
     experience: string
@@ -115,6 +139,7 @@ export type Dictionary = {
     cv: string
     project: string
     visitProject: string
+    readStory: string
     inProgress: {
       label: string
     }
@@ -181,6 +206,7 @@ export type Dictionary = {
   intro: Intro
   about: About
   contactPage: ContactPage
+  saberBuilder: SaberBuilderPage
   experience: Experience[]
   work: Project[]
   maker: Project[]

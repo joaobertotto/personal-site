@@ -6,12 +6,14 @@ type ProjectGroupProps = {
   label: string
   projects: Project[]
   visitLabel: string
+  storyLabel: string
 }
 
 export function ProjectGroup({
   label,
   projects,
   visitLabel,
+  storyLabel,
 }: ProjectGroupProps) {
   if (projects.length === 0) {
     return null
@@ -28,6 +30,7 @@ export function ProjectGroup({
             key={project.id}
             project={project}
             visitLabel={visitLabel}
+            storyLabel={storyLabel}
           />
         ))}
       </div>

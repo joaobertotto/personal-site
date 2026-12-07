@@ -31,7 +31,7 @@ export function MosaicTile({
 
   return (
     <InsetRevealTile
-      href={`/portfolio#${project.id}`}
+      href={project.pagePath ?? `/portfolio#${project.id}`}
       span={span}
       className={className}
       scrim={showCover}
